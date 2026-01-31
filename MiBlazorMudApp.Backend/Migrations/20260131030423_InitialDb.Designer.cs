@@ -11,8 +11,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace MiBlazorMudApp.Backend.Migrations
 {
     [DbContext(typeof(DataContext))]
-    [Migration("20251016123203_CountryStateCityDB")]
-    partial class CountryStateCityDB
+    [Migration("20260131030423_InitialDb")]
+    partial class InitialDb
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
