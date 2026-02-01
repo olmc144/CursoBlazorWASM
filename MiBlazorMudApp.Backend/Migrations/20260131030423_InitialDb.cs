@@ -5,7 +5,7 @@
 namespace MiBlazorMudApp.Backend.Migrations
 {
     /// <inheritdoc />
-    public partial class CountryStateCityDB : Migration
+    public partial class InitialDb : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
